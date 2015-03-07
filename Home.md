@@ -17,6 +17,35 @@ Reference Table
   <td>TDatabase</td>
   <td>TFireDatabase</td>
 </td>
+<tr>
+  <td>TSession</td>
+  <td>TFireSession</td>
+</td>
+<tr>
+  <td>TTable</td>
+  <td>TFireTable</td>
+</td>
+<tr>
+  <td>TSessions</td>
+  <td>TFireSessions</td>
+</td>
+<tr>
+  <td>TQuery</td>
+  <td>TFireQuery</td>
+</td>
+<tr>
+  <td>TStoredProc</td>
+  <td>TFireStoredProc</td>
+</td>
+<tr>
+  <td>Session</td>
+  <td>FireSession</td>
+</td>
+<tr>
+  <td>Sessions</td>
+  <td>FireSessions</td>
+</td>
+
 <table>
 
 
